@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt.gz
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+
+# Environment Variables & Secrets
+.env
+.env.local
+credentials.py
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
